@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detalle del Curso | Gestión de ambientes Putumayo</title>
+    
+    <link rel="stylesheet" href="./styles.css">
+    <link rel="stylesheet" href="./layout.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body class="layout-app bg-slate-50 font-[Inter] text-slate-800">
+
+    <a class="sr-only fixed left-4 top-4 z-50 rounded-md bg-white px-4 py-2 font-semibold text-indigo-800 shadow-lg focus:not-sr-only focus:outline-2 focus:outline-offset-2 focus:outline-indigo-700" href="#contenido">Saltar al contenido</a>
+
+    <header class="relative border-b border-slate-200 bg-white shadow-sm">
+        <div class="layout-header-inner">
+            <a class="min-w-0 text-lg font-bold tracking-tight text-indigo-950" href="index.html">Gestión de ambientes e instructores</a>
+            <details class="group relative justify-self-end md:justify-self-auto">
+                <summary class="flex cursor-pointer list-none items-center gap-2 rounded-md border border-slate-300 px-3 py-2 text-sm font-semibold text-slate-700 hover:bg-slate-50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-700 md:hidden">
+                    Menú
+                    <svg class="size-4 transition-transform group-open:rotate-180" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+                        <path fill-rule="evenodd" d="M5.22 7.47a.75.75 0 0 1 1.06 0L10 11.19l3.72-3.72a.75.75 0 1 1 1.06 1.06l-4.25 4.25a.75.75 0 0 1-1.06 0L5.22 8.53a.75.75 0 0 1 0-1.06Z" clip-rule="evenodd" />
+                    </svg>
+                </summary>
+                <nav class="absolute right-0 top-full z-20 mt-2 hidden min-w-56 rounded-lg border border-slate-200 bg-white p-2 shadow-lg group-open:block md:static md:mt-0 md:block md:min-w-0 md:border-0 md:bg-transparent md:p-0 md:shadow-none" aria-label="Menú principal">
+                    <ul class="flex flex-col gap-1 md:flex-row md:items-center lg:gap-2">
+                        <li><a class="block rounded-md px-3 py-2 text-sm font-medium text-slate-700 transition hover:bg-indigo-50 hover:text-indigo-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-700" href="index.html">Inicio</a></li>
+                        <li><a class="block rounded-md bg-indigo-50 px-3 py-2 text-sm font-semibold text-indigo-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-700" href="consulta-cursos.html" aria-current="page">Cursos</a></li>
+                        <li><a class="block rounded-md px-3 py-2 text-sm font-medium text-slate-700 transition hover:bg-indigo-50 hover:text-indigo-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-700" href="municipios.html">Municipios</a></li>
+                        <li><a class="block rounded-md px-3 py-2 text-sm font-medium text-slate-700 transition hover:bg-indigo-50 hover:text-indigo-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-700" href="disponibilidad.html">Disponibilidad</a></li>
+                        <li><a class="block rounded-md px-3 py-2 text-sm font-medium text-slate-700 transition hover:bg-indigo-50 hover:text-indigo-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-700" href="asignacion.html">Asignación</a></li>
+                    </ul>
+                </nav>
+            </details>
+        </div>
+    </header>
+
+    <main id="contenido" class="layout-main">
+        
+        <h1 class="mb-6 text-3xl font-bold tracking-tight text-slate-950">Detalle del Curso</h1>
+
+        <section class="mb-8 rounded-xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6" aria-labelledby="info-curso">
+            <h2 id="info-curso" class="mb-4 text-xl font-semibold text-slate-900">Información General</h2>
+            <div class="layout-info-grid">
+                <p class="rounded-lg bg-slate-50 p-4"><strong class="text-slate-600">Ficha:</strong> 100001</p>
+                <p class="rounded-lg bg-slate-50 p-4"><strong class="text-slate-600">Programa:</strong> Análisis y Desarrollo de Software</p>
+                <p class="rounded-lg bg-slate-50 p-4"><strong class="text-slate-600">Municipio:</strong> Puerto Asís</p>
+                <p class="rounded-lg bg-slate-50 p-4"><strong class="text-slate-600">Sede:</strong> CAAA - 2</p>
+                <p class="rounded-lg bg-slate-50 p-4"><strong class="text-slate-600">Aula:</strong> 103</p>
+                <p class="rounded-lg bg-slate-50 p-4"><strong class="text-slate-600">Instructor:</strong> Marlon Monsalve</p>
+            </div>
+        </section>
+
+        <section aria-labelledby="titulo-horario">
+            <h2 id="titulo-horario" class="mb-4 text-xl font-semibold text-slate-900">Horario Semanal</h2>
+            <div class="overflow-x-auto rounded-xl border border-slate-200 bg-white shadow-sm">
+                <table class="w-full min-w-[760px] border-collapse text-left text-sm">
+                    <caption class="px-4 py-3 text-left text-sm text-slate-600">Horario de la ficha 100001, Sede CAAA - 2, Aula 103</caption>
+                    <thead class="bg-slate-100 text-slate-700">
+                        <tr>
+                            <th class="border-y border-slate-200 px-4 py-3 font-semibold" scope="col">Horario</th>
+                            <th class="border-y border-slate-200 px-4 py-3 font-semibold" scope="col">Lunes</th>
+                            <th class="border-y border-slate-200 px-4 py-3 font-semibold" scope="col">Martes</th>
+                            <th class="border-y border-slate-200 px-4 py-3 font-semibold" scope="col">Miércoles</th>
+                            <th class="border-y border-slate-200 px-4 py-3 font-semibold" scope="col">Jueves</th>
+                            <th class="border-y border-slate-200 px-4 py-3 font-semibold" scope="col">Viernes</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-slate-200">
+                        <tr>
+                            <th class="whitespace-nowrap px-4 py-3 font-medium text-slate-700" scope="row">7:00 a 12:00</th>
+                            <td class="px-4 py-3">Análisis y Desarrollo de Software</td>
+                            <td class="px-4 py-3 text-slate-500">Sin clase</td>
+                            <td class="px-4 py-3">Análisis y Desarrollo de Software</td>
+                            <td class="px-4 py-3">Análisis y Desarrollo de Software</td>
+                            <td class="px-4 py-3 text-slate-500">Sin clase</td>
+                        </tr>
+                        <tr>
+                            <th class="whitespace-nowrap px-4 py-3 font-medium text-slate-700" scope="row">13:00 a 18:00</th>
+                            <td class="px-4 py-3">Análisis y Desarrollo de Software</td>
+                            <td class="px-4 py-3 text-slate-500">Sin clase</td>
+                            <td class="px-4 py-3">Análisis y Desarrollo de Software</td>
+                            <td class="px-4 py-3 text-slate-500">Sin clase</td>
+                            <td class="px-4 py-3 text-slate-500">Sin clase</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <footer class="border-t border-slate-200 bg-white">
+        <div class="layout-footer-inner text-sm text-slate-600">
+            <p>Centro Agroforestal y Acuícola Arapaima - SENA Regional Putumayo</p>
+        </div>
+    </footer>
+</body>
+
+</html>
